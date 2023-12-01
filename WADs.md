@@ -351,3 +351,9 @@ ISSUES:
 **Paths to app:**
 + No need. That's the same DOL as original.
 
+-----------------------------------------------------------------------
+## WiiLink SPD Loader
+[Preview](https://youtu.be/Kc0BoKIdi9s)
+- Tested on Dolphin (emuNAND) and on an real Wii
+- Animation and layout for banner created by me
+- Thanks to playerjmr for helping me with the forwarder
