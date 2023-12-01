@@ -189,6 +189,8 @@ NOTE: IF YOU HAVE ISSUES WITH THIS CHANNEL, INCLUDING FREEZING OR CAUSING A "WII
 - Animation and layout for icon and banner created by me
 - Tested on Dolphin (emuNAND) and on an real Wii
 
+Update 01/12/2023: Now it's available with custom banner for vWii and Wii mini
+
 -----------------------------------------------------------------------
 ## 240p Test Suite
 [Preview](https://youtu.be/Ci8HwEHIPVo)
