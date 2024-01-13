@@ -357,3 +357,17 @@ ISSUES:
 - Tested on Dolphin (emuNAND) and on an real Wii
 - Animation and layout for banner created by me
 - Thanks to playerjmr for helping me with the forwarder
+
+-----------------------------------------------------------------------
+## LibreShop
+[Preview](https://youtu.be/sHHBvNUBMeQ)
+- Tested on Dolphin (emuNAND) and on an real Wii
+- Animation and layout for banner created by me
+- Animation concept made by emilydaemon
+
+**Paths to app:**
++ SD:/apps/libreshop/boot.dol
++ USB:/apps/libreshop/boot.dol
+
+ISSUES:
+1. It would crash if you try to load the forwarder from the Dolphin Emulator!
