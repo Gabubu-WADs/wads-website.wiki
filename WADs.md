@@ -222,7 +222,7 @@ Update 01/12/2023: Now it's available with custom banner for vWii and Wii mini
 ## Wii Donut
 [Preview](https://youtu.be/tGmLa-JnolA)
 - Animation and layout for icon and banner created by me
-- Tested on Dolphin (emuNAND) and on an real Wii
+- Tested on Dolphin (emuNAND), on an real Wii and vWii (thanks to mixerpeakey8)
 - Animation concept made by [jornmann](https://www.youtube.com/channel/UC67tDeBjSCbY80F5a6wJogg)
 
 **Paths to app:**
