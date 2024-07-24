@@ -323,7 +323,6 @@ ISSUES:
 [Preview](https://youtu.be/o-MjNK8ICoM)
 - Tested on Dolphin (emuNAND) and on an real Wii
 - Animation and layout for banner created by me
-- Icon made by Binski and Kirbeast
 
 **Paths to app:**
 + SD:/apps/tetwiis/boot.elf
